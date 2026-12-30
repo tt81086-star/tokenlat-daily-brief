@@ -2,6 +2,8 @@
 
 Repository: `tokenlat-daily-brief`
 
+![TokenLat Daily Brief — public-information edition](assets/hero.png)
+
 **Public-info daily brief built on TokenLat's Responses API.** One request uses the built-in server-side `web_search` tool, then returns a short structured brief: **要闻 / 影响 / 风险 / 反方观点 / 来源 / 边界** (what happened / why it matters / risks / the other side / sources / boundary).
 
 - **Positioning:** This is a **TokenLat Responses API standalone recipe**, not a LatCraft asset, not a LatCraft-native reproduction. It does not require or call LatCraft.
